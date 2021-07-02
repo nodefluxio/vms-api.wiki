@@ -1,6 +1,4 @@
-
-## VMS Client
-For using a vms client, please install [docker](https://docs.docker.com/engine/install/ubuntu/) first, then pull the image from the nodefluxio dockerhub repository.
+For using a vms client, please install [docker](https://docs.docker.com/engine/install/ubuntu/) first, then pull the docker image from nodefluxio dockerhub repository.
 ```
 docker pull nodefluxio/vms-client:latest
 docker run -it --name=vmsc -d --net=host -t nodefluxio/vms-client:latest
@@ -18,7 +16,7 @@ huawei://username:password@vms_ip:vms_port/live-stream?cameracode=value2&nvrcode
 huawei://nodeflux:nodeflux123@10.18.200.224:5678/live-stream?cameracode=06538230000000000101&nvrcode=f67600a1830a426ca885f4b9b7416162&vmsip=10.18.200.254&transport=tcp
 ```
 
-### Request:
+### Request
 
 - Port : 4040
 - Endpoint: `/hello`
@@ -31,4 +29,4 @@ huawei://nodeflux:nodeflux123@10.18.200.224:5678/live-stream?cameracode=06538230
 ```
 
 ### Response
-Please see [response](assets/response.json) to get body response.
+Please see [response](github.com/nodefluxio/vms-api/assets/response.json) to get body response.
