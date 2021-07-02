@@ -29,4 +29,4 @@ huawei://nodeflux:nodeflux123@10.18.200.224:5678/live-stream?cameracode=06538230
 ```
 
 ### Response
-Please see [response](github.com/nodefluxio/vms-api/assets/response.json) to get body response.
+Please see [response](https://github.com/nodefluxio/vms-api/blob/master/assets/response.json) to get body response.
